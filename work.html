@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slack UI - Bootstrap</title>
+
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .btn-purple {
+      background-color: #611f69;
+      color: white;
+    }
+
+    .btn-purple:hover {
+      background-color: #4a154b;
+      color: white;
+    }
+
+    .hero {
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .collab-section {
+      padding: 80px 0;
+    }
+
+    .green-box {
+      background-color: #2eb67d;
+      border-radius: 20px;
+      height: 350px;
+      position: relative;
+    }
+
+    .mockup {
+      position: absolute;
+      top: 60px;
+      left: 10%;
+      width: 80%;
+      height: 220px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white px-5">
+  <a class="navbar-brand fw-bold" href="#">
+    <img src="images/slack.png" alt="Slack Logo" width="120" height="45">
+  </a>
+
+
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+    <ul class="navbar-nav mx-auto">
+      <li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="featuresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Features
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="featuresDropdown">
+    <li><a class="dropdown-item" href="#">Messaging</a></li>
+    <li><a class="dropdown-item" href="#">Collaboration</a></li>
+    <li><a class="dropdown-item" href="#">Integrations</a></li>
+  </ul>
+</li>
+
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="solutionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Solutions
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="solutionsDropdown">
+    <li><a class="dropdown-item" href="#">Small Business</a></li>
+    <li><a class="dropdown-item" href="#">Large Enterprise</a></li>
+  </ul>
+</li>
+ <li class="nav-item"><a class="nav-link" href="#">Enterprice</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Resources</a></li>
+       <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+    </ul>
+
+    <div>
+      <button class="btn btn-outline-dark me-2">Talk to Sales</button>
+      <button class="btn btn-purple">Get Started</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero container">
+  <h1 class="display-4 fw-bold">Where Work Happens</h1>
+  <p class="lead mt-3">
+    Start a conversation. Close your next deal.  
+    Team up with AI agents. It all happens in Slack.
+  </p>
+
+  <div class="mt-4">
+    <button class="btn btn-purple btn-lg me-2">Get Started</button>
+  <button class="btn btn-outline-secondary btn-lg" style="color: purple;">
+  Find Your Plan->
+</button>
+
+  </div>
+</section>
+
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-light py-5">
+  <div class="container text-center">
+    
+    <div class="d-flex justify-content-center flex-wrap align-items-center gap-4">
+      <img src="images/gm.png" alt="Logo 1" height="50">
+      <img src="images/c2 (1).png" alt="Logo 2" height="50">
+        <img src="images/TARGET.png" alt="Logo 2" height="50">
+      <img src="images/c4.png" alt="Logo 3" height="50">
+      <img src="images/c5.png" alt="Logo 4" height="50">
+      <img src="images/c6.png" alt="Logo 5" height="50">
+     
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
